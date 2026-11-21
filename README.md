@@ -5,7 +5,15 @@ dynamic programming to maximize agreement with the input quartets. It constructs
 candidate bipartitions directly from quartet-derived neighbor-joining trees and
 randomized taxon subsets, without requiring complete gene trees.
 
-## Build
+## Installation (recommended)
+
+Install ASTRAQ from Bioconda:
+
+```bash
+conda install -c bioconda astraq
+```
+
+## Build from source
 
 You need a C++17 compiler and `make`. ASTRAQ has no other dependencies.
 
@@ -35,7 +43,7 @@ make test
 This runs ASTRAQ on the small quartet files in `tests/data` and compares the
 results with the trees in `tests/expected`.
 
-## Install
+## Install from source
 
 ```bash
 make install                         # installs to /usr/local/bin
@@ -45,6 +53,8 @@ make install PREFIX="$HOME/.local"   # installs to ~/.local/bin
 ## Usage
 
 Display the available options or reconstruct a tree from a quartet file:
+
+For a Conda installation, use `ASTRAQ` instead of `./ASTRAQ` below.
 
 ```bash
 ./ASTRAQ --help
